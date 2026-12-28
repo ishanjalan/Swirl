@@ -1,0 +1,1 @@
+import{Et as e,St as s,Tt as n,at as r,o,t,y as i}from"../chunks/CDckj-FG.js";import{a}from"../chunks/0ZgqFlVm.js";function c(c,l){e(l,!1),i();{let e=s(()=>t.error?.message),n=s(()=>o(`/`));a(c,{get status(){return t.status},get message(){return r(e)},get homeHref(){return r(n)},accentClass:`bg-fuchsia-500/10 text-fuchsia-400 hover:bg-fuchsia-500/20`})}n()}export{c as component};
